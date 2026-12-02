@@ -132,6 +132,51 @@ CATEGORY_REPLACEMENTS = [
 ]
 
 
+# ---------------------------------------------------------------------------
+# SET lobdesc BASED ON category  (checked after the category renames above).
+# Category must match exactly. Add a line to cover more, e.g.
+#     "Pediatric Dentist": "Dentistry",
+# ---------------------------------------------------------------------------
+LOBDESC_BY_CATEGORY = {
+    "Dentist": "Dentistry",
+}
+
+
+def has(text: str, word: str) -> bool:
+    """True if `word` appears anywhere in `text`, ignoring upper/lower case."""
+    return word.lower() in (text or "").lower()
+
+
+def apply_custom_rules(v: dict) -> None:
+    """
+    Extra rules, run after the category renames. They run top to bottom, so if
+    two rules change the same element, the LOWER one wins. All "contains" checks
+    ignore upper/lower case.
+    """
+    title = v.get("title", "")
+
+    # Bariatric NP: swap -> category "Nurse Practitioner", lobdesc "Bariatrics"
+    if has(v.get("category"), "bariatric") and has(v.get("lobdesc"), "Nurse Practitioner"):
+        v["category"] = "Nurse Practitioner"
+        v["lobdesc"] = "Bariatrics"
+
+    # Registered Nurse lobdesc: "Oncology" if the title says Oncology, otherwise "General Practice"
+    if has(v.get("lobdesc"), "Registered Nurse"):
+        v["lobdesc"] = "Oncology" if has(title, "Oncology") else "General Practice"
+
+    # Title-based lobdesc
+    if has(title, "Geriatric"):
+        v["lobdesc"] = "Geriatrics"
+    if has(title, "Nurse Educator"):
+        v["lobdesc"] = "Nursing Education"
+
+    # Title-based category
+    if has(title, "LCSW") or has(title, "Social Worker"):
+        v["category"] = "Licensed Social Worker"
+    if has(title, "Radiolo") and v.get("lobdesc", "").strip().lower() == "imaging":
+        v["category"] = "Radiology Tech"
+
+
 def replace_all(text: str, rules) -> str:
     for find, repl in rules:
         text = re.sub(re.escape(find), lambda _m: repl, text, flags=re.IGNORECASE)
@@ -177,6 +222,9 @@ def main() -> None:
         values["company"] = COMPANY_NAME
         values["description"] = replace_all(values.get("description", ""), DESCRIPTION_REPLACEMENTS)
         values["category"] = replace_all(values.get("category", ""), CATEGORY_REPLACEMENTS)
+        if values["category"] in LOBDESC_BY_CATEGORY:
+            values["lobdesc"] = LOBDESC_BY_CATEGORY[values["category"]]
+        apply_custom_rules(values)
 
         lines.append("\t\t<job>")
         for source_name, output_name in FIELDS:
