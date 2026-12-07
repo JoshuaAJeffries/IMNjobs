@@ -50,7 +50,21 @@ FIELDS = [
     ("lobcode", "lobcode"),
     ("lobdesc", "lobdesc"),
     ("category", "category"),
+    ("salarylow", "salarylow"),
+    ("salaryhigh", "salaryhigh"),
+    ("industrydesc", "industrydesc"),
 ]
+
+# Elements written even when blank (as <name></name>). Other blank elements are left out.
+KEEP_EMPTY = {"salarylow", "salaryhigh", "industrydesc"}
+
+# ---------------------------------------------------------------------------
+# SALARY
+# ---------------------------------------------------------------------------
+DEFAULT_HOURS_PER_WEEK = 40     # used when the salary text doesn't say how many hours
+HOURS_PER_DAY = 8               # used to turn a daily rate into a weekly one
+WEEKS_PER_YEAR = 52
+ANNUALIZE_JOBTYPES = {"Permanent"}
 
 # ---------------------------------------------------------------------------
 # FIND / REPLACE  - copied in order from the macro. Like Excel, matching ignores
@@ -177,6 +191,44 @@ def apply_custom_rules(v: dict) -> None:
         v["category"] = "Radiology Tech"
 
 
+def split_salary(text: str, jobtype: str):
+    """
+    "$40 to $45 per hour" -> ("83200", "93600") for Permanent jobs (40 hrs x 52 wks).
+    Handles "to", "-", single amounts, commas, and hour/day/week/month/year.
+    Returns ("", "") if no amount is found or the amount is 0.
+    """
+    text = (text or "").lower()
+
+    # Hours per week, if the text gives it (e.g. "36 hours per week", "24 hrs/wk")
+    hours = DEFAULT_HOURS_PER_WEEK
+    m = re.search(r"(\d+(?:\.\d+)?)\s*(?:hours|hrs|hr)\s*(?:per|/|a|each)?\s*(?:week|wk)", text)
+    if m:
+        hours = float(m.group(1))
+        text = text.replace(m.group(0), " ")
+
+    amounts = [float(n.replace(",", "")) for n in re.findall(r"\d[\d,]*(?:\.\d+)?", text)]
+    amounts = [a for a in amounts if a > 0][:2]
+    if not amounts:
+        return "", ""
+    low, high = min(amounts), max(amounts)
+
+    if jobtype in ANNUALIZE_JOBTYPES:
+        if re.search(r"hour|hourly|\bhr\b", text):
+            factor = hours * WEEKS_PER_YEAR
+        elif re.search(r"\bday\b|daily", text):
+            factor = (hours / HOURS_PER_DAY) * WEEKS_PER_YEAR
+        elif re.search(r"week|\bwk\b", text):
+            factor = WEEKS_PER_YEAR
+        elif re.search(r"month", text):
+            factor = 12
+        else:
+            factor = 1      # already per year, or no period given
+        low, high = low * factor, high * factor
+
+    fmt = lambda x: f"{x:.0f}" if jobtype in ANNUALIZE_JOBTYPES or x == int(x) else f"{x:.2f}"
+    return fmt(low), fmt(high)
+
+
 def replace_all(text: str, rules) -> str:
     for find, repl in rules:
         text = re.sub(re.escape(find), lambda _m: repl, text, flags=re.IGNORECASE)
@@ -226,10 +278,14 @@ def main() -> None:
             values["lobdesc"] = LOBDESC_BY_CATEGORY[values["category"]]
         apply_custom_rules(values)
 
+        if values.get("industrydesc", "").upper() == "N.A.":
+            values["industrydesc"] = ""
+        values["salarylow"], values["salaryhigh"] = split_salary(values.get("salary", ""), values.get("jobtype", ""))
+
         lines.append("\t\t<job>")
         for source_name, output_name in FIELDS:
             value = values.get(source_name, "")
-            if value:  # Excel left empty cells out of the export
+            if value or source_name in KEEP_EMPTY:  # Excel left other empty cells out
                 lines.append(f"\t\t\t<{output_name}>{escape(value)}</{output_name}>")
         lines.append("\t\t</job>")
         kept += 1
