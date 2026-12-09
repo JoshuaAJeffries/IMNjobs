@@ -1,0 +1,37 @@
+name: Update IAS job feed
+
+on:
+  schedule:
+    - cron: "47 * * * *"   # hourly at :47 (the Clinical Magnet feed runs at :17)
+  workflow_dispatch:        # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-feed        # same group as the Clinical Magnet workflow, so they never collide
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: python ias_transform.py
+        env:
+          SOURCE_URL: ${{ secrets.SOURCE_URL }}   # same secret the Clinical Magnet feed uses
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/IASjobs.csv output/IASjobs.xml
+          git diff --staged --quiet && echo "No changes" && exit 0
+          git commit -m "Update IAS job feed $(date -u +%FT%TZ)"
+          git pull --rebase
+          git push
