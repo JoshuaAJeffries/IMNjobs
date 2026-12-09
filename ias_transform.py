@@ -24,53 +24,39 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 # ---------------------------------------------------------------------------
-# Settings (the constant values the macro filled in)
+# Settings
 # ---------------------------------------------------------------------------
 BRANCH_CODE = "200"                       # "filters out positions nurse cafe doesn't have"
-COMPANY_NAME = "Independence Anesthesia Services"
-CONTACT_NAME = "IAS Recruiters"
-CONTACT_EMAIL = "info@ias.health"
-CONTACT_PHONE = "706-425-8545"
-EMPLOYMENT_STATUS = "1099"
 JOB_DURATION = "Locum Tenens"
-FIRST_CALL = "unknown"
+COMPANY_NAME = "Independence Anesthesia Services"
+
+# Care setting, taken from the feed's <category>. Matching ignores upper/lower
+# case and extra spaces. Any category not listed here leaves care_setting blank.
+# To add one, add a line like:  "Anesthesia Obstetric": "Obstetric",
+CARE_SETTING_BY_CATEGORY = {
+    "Anesthesia General": "General",
+    "CRNA": "General",
+    "Anesthesia Cardiac": "Cardiac",
+    "Anesthesia Pediatric": "Pediatric",
+    "Anesthesia Trauma": "Trauma",
+}
 
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "output"))
 
 COLUMNS = [
     "job_post_type_required",      # A  lobdesc -> CRNA / Anesthesiologist
     "job_title_required",          # B  title
-    "job_description_required",    # C  cleaned description
-    "job_duration_required",       # D  Locum Tenens
-    "private_notes",               # E  referencenumber
-    "facility_name",               # F
-    "facility_address",            # G
-    "facility_city_required",      # H  city
-    "facility_state_required",     # I  state
-    "employment_status_required",  # J  1099
-    "start_date",                  # K
-    "end_date",                    # L
-    "first_call_required",         # M  unknown
-    "day_off_first_call",          # N
-    "second_call_required",        # O
-    "state_license_required",      # P  state
-    "company_name_required",       # Q  Independence Anesthesia Services
-    "name_required",               # R  IAS Recruiters
-    "contact_email_required",      # S  info@ias.health
-    "contact_city",                # T
-    "contact_state",               # U
-    "contact_zip_code",            # V
-    "contact_phone_required",      # W  706-425-8545
-    "prefered_contact_method",     # X  (spelling kept from the original)
-    "link_to_apply",               # Y
-    "sms_yes_no",                  # Z
-    "sms_no",                      # AA
-    "new_grad_accepted",           # AB
-    "minimum_salary",              # AC
-    "maximum_salary",              # AD
-    "internal_job_id",             # AE referencenumber
-    "job_keywords",                # AF
-    "upgrade_job",                 # AG
+    "care_setting",                # C  from category (see CARE_SETTING_BY_CATEGORY)
+    "job_description_required",    # D  cleaned description
+    "job_duration_required",       # E  Locum Tenens
+    "private_notes",               # F  referencenumber
+    "facility_city_required",      # G  city
+    "facility_state_required",     # H  state
+    "company_name_required",       # I  Independence Anesthesia Services
+    "minimum_salary",              # J  (blank)
+    "maximum_salary",              # K  (blank)
+    "internal_job_id",             # L  referencenumber
+    "industrydesc",                # M  industrydesc from the feed
 ]
 
 # Description clean-up, in the exact order the macro ran it ("run I cleanup").
@@ -127,6 +113,13 @@ def job_post_type(lobdesc: str) -> str:
     return value
 
 
+_CARE_SETTING = {" ".join(k.lower().split()): v for k, v in CARE_SETTING_BY_CATEGORY.items()}
+
+
+def care_setting(category: str) -> str:
+    return _CARE_SETTING.get(" ".join(category.lower().split()), "")
+
+
 def fetch_feed(url: str) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": "ias-feed-converter/1.0"})
     with urllib.request.urlopen(req, timeout=180) as resp:
@@ -150,20 +143,20 @@ def convert(xml_bytes: bytes) -> list[dict]:
         row.update({
             "job_post_type_required": job_post_type(text_of(job, "lobdesc")),
             "job_title_required": text_of(job, "title"),
+            "care_setting": care_setting(text_of(job, "category")),
             "job_description_required": clean_description(text_of(job, "description")),
             "job_duration_required": JOB_DURATION,
             "private_notes": ref,
             "facility_city_required": text_of(job, "city"),
             "facility_state_required": state,
-            "employment_status_required": EMPLOYMENT_STATUS,
-            "first_call_required": FIRST_CALL,
-            "state_license_required": state,
             "company_name_required": COMPANY_NAME,
-            "name_required": CONTACT_NAME,
-            "contact_email_required": CONTACT_EMAIL,
-            "contact_phone_required": CONTACT_PHONE,
             "internal_job_id": ref,
+            "industrydesc": text_of(job, "industrydesc"),
         })
+        # Any cell that is just "N.A." becomes blank.
+        for col, val in row.items():
+            if val.strip().upper() == "N.A.":
+                row[col] = ""
         rows.append(row)
     return rows
 
