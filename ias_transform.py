@@ -52,11 +52,13 @@ COLUMNS = [
     "private_notes",               # F  referencenumber
     "facility_city_required",      # G  city
     "facility_state_required",     # H  state
-    "company_name_required",       # I  Independence Anesthesia Services
-    "minimum_salary",              # J  (blank)
-    "maximum_salary",              # K  (blank)
-    "internal_job_id",             # L  referencenumber
-    "industrydesc",                # M  industrydesc from the feed
+    "postalcode",                  # I  postalcode from the feed
+    "country",                     # J  country from the feed
+    "company_name_required",       # K  Independence Anesthesia Services
+    "minimum_salary",              # L  (blank)
+    "maximum_salary",              # M  (blank)
+    "internal_job_id",             # N  referencenumber
+    "industrydesc",                # O  industrydesc from the feed
 ]
 
 # Description clean-up, in the exact order the macro ran it ("run I cleanup").
@@ -149,6 +151,8 @@ def convert(xml_bytes: bytes) -> list[dict]:
             "private_notes": ref,
             "facility_city_required": text_of(job, "city"),
             "facility_state_required": state,
+            "postalcode": text_of(job, "postalcode"),
+            "country": text_of(job, "country"),
             "company_name_required": COMPANY_NAME,
             "internal_job_id": ref,
             "industrydesc": text_of(job, "industrydesc"),
