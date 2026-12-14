@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-	  git add output/IMN_jobs_published.xml output/IMNjobs_transform_notes.csv
+	  		git add output/IMN_jobs_published.xml output/IMNjobs_transform_notes.csv
           git diff --staged --quiet && echo "No changes" && exit 0
           git commit -m "Update job feed $(date -u +%FT%TZ)"
           git push
