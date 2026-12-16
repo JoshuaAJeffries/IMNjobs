@@ -34,6 +34,31 @@ COMPANY_BY_BRANCH = {
 COMPANY_DEFAULT = None   # None = keep what the feed says ("Icon Medical")
 
 # ---------------------------------------------------------------------------
+# BRANCHES TO LEAVE OUT of the published file. Every other branch is kept,
+# including new ones that appear later (those also get a note).
+#   200 = Anesthesia, 400 = CM Physicians, 500 = Clinical Magnet
+# ---------------------------------------------------------------------------
+EXCLUDE_BRANCHCODES = {"200", "400", "500"}
+
+# Also leave out any job with one of these job types (exact match, upper/lower case ignored)
+EXCLUDE_JOBTYPES = {"Permanent"}
+# ...EXCEPT Permanent jobs whose title contains one of these (upper/lower case and
+# hyphens ignored, so "Temp-to-Perm" and "TEMP TO PERM" both count)
+ALLOW_PERMANENT_TITLE_WORDS = ["Temp to Perm", "Locums to Hire", "Locum to Hire"]
+# ...or whose title contains any of these words (upper/lower case ignored).
+# This applies even to Temp to Perm / Locums to Hire titles.
+EXCLUDE_TITLE_WORDS = ["Direct hire", "Direct-hire", "Directhire"]
+
+# ---------------------------------------------------------------------------
+# RENAME branchdesc values (exact match, upper/lower case ignored)
+# ---------------------------------------------------------------------------
+BRANCHDESC_RENAMES = {
+    "Dental": "ICON Dental",
+    "Medical": "ICON Medical",
+    "Advanced Practice": "ICON Medical",
+}
+
+# ---------------------------------------------------------------------------
 # WHAT THE SCRIPT EXPECTS. Anything else gets a note in IMNjobs_transform_notes.csv.
 # Add a value here once you've checked it and it's fine.
 # ---------------------------------------------------------------------------
@@ -409,10 +434,27 @@ def main() -> None:
         "\t<jobs>",
     ]
     seen_ids = set()
+    published = 0
+    left_out = Counter()
     for job in all_jobs:
         tags = [child.tag for child in job if isinstance(child.tag, str)]
         values = {child.tag: (child.text or "").strip() for child in job if isinstance(child.tag, str)}
+        if values.get("branchcode", "") in EXCLUDE_BRANCHCODES:
+            continue
+        if values.get("jobtype", "").lower() in {t.lower() for t in EXCLUDE_JOBTYPES}:
+            plain_title = " ".join(values.get("title", "").replace("-", " ").split())
+            if not any(has(plain_title, w) for w in ALLOW_PERMANENT_TITLE_WORDS):
+                left_out["job type " + values["jobtype"]] += 1
+                continue
+        if any(has(values.get("title", ""), w) for w in EXCLUDE_TITLE_WORDS):
+            left_out["Direct hire title"] += 1
+            continue
+        published += 1
         check_source(values, tags, seen_ids)
+
+        renames = {k.lower(): new for k, new in BRANCHDESC_RENAMES.items()}
+        if values.get("branchdesc", "").lower() in renames:
+            values["branchdesc"] = renames[values["branchdesc"].lower()]
 
         branch = values.get("branchcode", "")
         if branch in COMPANY_BY_BRANCH:
@@ -446,10 +488,16 @@ def main() -> None:
                 lines.append(f"\t\t\t<{output_name}>{escape(value)}</{output_name}>")
         lines.append("\t\t</job>")
 
+    if published == 0:
+        sys.exit("Every job was in an excluded branch - not publishing an empty feed.")
+
     lines += ["\t</jobs>", "</source>"]
     OUTPUT.parent.mkdir(exist_ok=True)
     OUTPUT.write_bytes("\r\n".join(lines).encode("utf-8"))
-    print(f"Transformed {len(all_jobs)} jobs -> {OUTPUT}")
+    print(f"Published {published} of {len(all_jobs)} jobs "
+          f"(left out branches {', '.join(sorted(EXCLUDE_BRANCHCODES))}) -> {OUTPUT}")
+    for reason, count in left_out.items():
+        print(f"  Also left out {count} job(s): {reason}")
     write_notes()
 
 
