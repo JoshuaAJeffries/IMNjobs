@@ -274,6 +274,7 @@ def apply_custom_rules(v: dict) -> None:
     get a note.
     """
     title = v.get("title", "")
+    original_lobdesc = v.get("lobdesc", "")
     lobdesc_rule = None   # which title rule last set lobdesc
 
     # Bariatric NP: swap -> category "Nurse Practitioner", lobdesc "Bariatrics"
@@ -336,6 +337,14 @@ def apply_custom_rules(v: dict) -> None:
         else:
             note(v, "lobdesc", v.get("lobdesc"),
                  "Category has Trauma Surgery but lobdesc isn't Nurse Practitioner - Trauma rule not applied")
+
+    # Cardiovascular Surgery APP -> category "Nurse Practitioner", lobdesc "Cardiovascular Surgery"
+    # (exact matches, upper/lower case ignored; Corrections still wins for lobdesc)
+    if (v.get("category", "").strip().lower() == "cardiovascular surgery"
+            and original_lobdesc.strip().lower() == "advanced practice providers"):
+        v["category"] = "Nurse Practitioner"
+        if v.get("lobdesc") != "Corrections":
+            v["lobdesc"] = "Cardiovascular Surgery"
 
     # Emergency Medicine NP / PA / NP/PA / APP (title) -> lobdesc "Emergency Medicine",
     # category "Nurse Practitioner". If the job is also correctional, lobdesc stays
