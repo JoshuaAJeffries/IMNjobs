@@ -312,6 +312,42 @@ def apply_custom_rules(v: dict) -> None:
             note(v, "lobdesc", v.get("lobdesc"),
                  "Title has Radiolo but lobdesc isn't Imaging or Physician - Radiolo rule not applied")
 
+    # Radiation Oncologist (title) -> category "Radiation Oncologist"
+    if has(title, "Radiation Oncologist"):
+        v["category"] = "Radiation Oncologist"
+
+    # Acute Care (NP) category -> lobdesc "Acute Care", category "Nurse Practitioner"
+    if has(v.get("category"), "Acute Care (NP)"):
+        v["lobdesc"] = "Acute Care"
+        v["category"] = "Nurse Practitioner"
+
+    # Correctional facility (description) -> lobdesc "Corrections";
+    # an Advanced Practice Provider category becomes "Nurse Practitioner"
+    if has(v.get("description"), "correctional") or has(v.get("description"), "corrections"):
+        v["lobdesc"] = "Corrections"
+        if has(v.get("category"), "Advanced Practice Provider"):
+            v["category"] = "Nurse Practitioner"
+
+    # Trauma Surgery NP -> lobdesc "Trauma Surgery", category "Nurse Practitioner"
+    if has(v.get("category"), "Trauma Surgery"):
+        if v.get("lobdesc", "").strip().lower() == "nurse practitioner":
+            v["lobdesc"] = "Trauma Surgery"
+            v["category"] = "Nurse Practitioner"
+        else:
+            note(v, "lobdesc", v.get("lobdesc"),
+                 "Category has Trauma Surgery but lobdesc isn't Nurse Practitioner - Trauma rule not applied")
+
+    # Emergency Medicine NP / PA / NP/PA / APP (title) -> lobdesc "Emergency Medicine",
+    # category "Nurse Practitioner". If the job is also correctional, lobdesc stays
+    # "Corrections" (Corrections wins).
+    if any(has(title, f"Emergency Medicine {x}") for x in ("NP", "PA", "APP")):
+        v["category"] = "Nurse Practitioner"
+        if v.get("lobdesc") == "Corrections":
+            note(v, "lobdesc", "Corrections",
+                 "Matches both Corrections and Emergency Medicine rules - Corrections used")
+        else:
+            v["lobdesc"] = "Emergency Medicine"
+
 
 def split_salary(text: str, v: dict):
     """
