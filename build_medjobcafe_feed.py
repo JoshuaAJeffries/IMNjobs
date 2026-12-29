@@ -203,11 +203,11 @@ POSITION_TYPE_SWAPS = [
 # If the first field contains the text, the second field is set to the new value.
 # They run top to bottom, after the swaps above, and ignore case. Order matters:
 # "correction" goes last because it overwrites the specialty the others look at.
-# Fields: jobtype = Occupation (column G), specialty = column H, jobtitle = column B.
+# Fields: occupation = column G, specialty = column H, jobtitle = column B.
 CONTAINS_RULES = [
     # (look in, text to find, field to set, new value)
-    ("specialty", "Director of Nursing", "jobtype", "Nursing Administrator"),
-    ("specialty", "Nurse Manager", "jobtype", "Nursing Administrator"),
+    ("specialty", "Director of Nursing", "occupation", "Nursing Administrator"),
+    ("specialty", "Nurse Manager", "occupation", "Nursing Administrator"),
     # The HomeHealth macro repeated the Nurse Manager rule, so it adds nothing here.
     ("jobtitle", "correction", "specialty", "Correctional Medicine"),
 ]
@@ -248,7 +248,7 @@ DESCRIPTION_SWAPS = [
 ]
 
 # Output tags, in MedJobCafe's order.
-OUTPUT_TAGS = ["jobtype", "jobnumber", "jobtitle", "specialty", "city", "state",
+OUTPUT_TAGS = ["occupation", "jobnumber", "jobtitle", "specialty", "city", "state",
                "emailaddress", "degree", "positiontype", "workenvironment",
                "jobdescription"]
 
@@ -461,7 +461,7 @@ def transform(fields, notes):
         notes["titles changed from APP, PA/NP etc. to NP"] += 1
 
     job = {
-        "jobtype": occupation,
+        "occupation": occupation,
         "jobnumber": pick(fields, "jobnumber"),
         "jobtitle": title,
         "specialty": specialty,
@@ -578,7 +578,7 @@ def run(problem):
     lines += counts(Counter(f"{pick(f, 'category')} / {pick(f, 'specialty')}"
                             for f in dropped
                             if not is_physician(f) and not is_physician_assistant(f)))
-    lines += ["", "### Occupations sent"] + counts(Counter(j["jobtype"] for j in jobs))
+    lines += ["", "### Occupations sent"] + counts(Counter(j["occupation"] for j in jobs))
     lines += ["", "### Specialties sent"] + counts(Counter(j["specialty"] for j in jobs))
     lines += ["", "### Contact emails sent"] + counts(Counter(j["emailaddress"] for j in jobs))
     lines += ["", "### Employers in the feed"] + counts(Counter(pick(f, "employer") for f in source))
