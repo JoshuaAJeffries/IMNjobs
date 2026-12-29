@@ -22,25 +22,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      # If this fails, nothing is committed and the last good feed stays live.
+      # If this fails, the last good feed stays live and only the error CSV is updated.
       - run: python build_medjobcafe_feed.py
 
       - name: Commit if changed
+        if: always()          # also after a failure, so the error CSV is saved
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add output/MedJobCafe.xml
+          git add output/
           git diff --staged --quiet && echo "No changes" && exit 0
           git commit -m "Update MedJobCafe feed $(date -u +%FT%TZ)"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
-
-      # Attaches MJC_errors-<time>.csv to the run (Actions tab > the run > Artifacts).
-      # Runs even if the feed failed; skipped when there were no problems.
-      - name: Upload error report
-        if: always() && hashFiles('errors/*.csv') != ''
-        uses: actions/upload-artifact@v4
-        with:
-          name: MJC_errors-run-${{ github.run_number }}
-          path: errors/*.csv
-          retention-days: 30
