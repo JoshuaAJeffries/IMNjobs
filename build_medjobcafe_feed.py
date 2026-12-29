@@ -7,10 +7,10 @@ Python version of the Excel macro A_a_NurseCafe. Standard library only.
     python build_medjobcafe_feed.py --input feed.xml    # use a saved copy instead
     python build_medjobcafe_feed.py --inspect           # only report what is in the feed
 
-A job that fails is skipped and listed in errors/MJC_errors-<time>.csv; the rest still
-publish. That file is only created when there is a problem.
+A job that fails is skipped and listed in output/MedJobCafe_errors.csv; the rest still
+publish. That file is rewritten every run, so it only has a header row when all is well.
 
-Nothing is written if the feed can't be read, a required field can't be found,
+The feed isn't written if the feed can't be read, a required field can't be found,
 no jobs pass the filter, or more than half of the jobs fail, so a bad run never replaces a good file.
 """
 import argparse
@@ -22,14 +22,13 @@ import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter
-from datetime import datetime, timezone
 from pathlib import Path
 
 FEED_URL = os.environ.get("FEED_URL") or (
     "https://app.jboard.io/board/11277/feeds/fnmfxoy1mu-all-imn-jobs"
 )
 OUTPUT = "output/MedJobCafe.xml"
-ERRORS_DIR = Path("errors")  # not committed; the workflow attaches it to the run
+ERRORS_CSV = Path("output/MedJobCafe_errors.csv")
 
 # ---------------------------------------------------------------------------
 # SETTINGS: edit these the way you used to edit the macro
@@ -623,15 +622,15 @@ def main():
         failure = str(error) if isinstance(error, Fatal) else f"{type(error).__name__}: {error}"
         problem("fatal", {}, f"run stopped, feed not updated: {failure}")
 
-    if problems:
-        ERRORS_DIR.mkdir(exist_ok=True)
-        path = ERRORS_DIR / f"MJC_errors-{datetime.now(timezone.utc):%Y-%m-%dT%H-%M-%SZ}.csv"
-        with path.open("w", newline="", encoding="utf-8-sig") as handle:  # -sig for Excel
+    if "--inspect" not in sys.argv:
+        ERRORS_CSV.parent.mkdir(exist_ok=True)
+        with ERRORS_CSV.open("w", newline="", encoding="utf-8-sig") as handle:  # -sig for Excel
             csv.writer(handle).writerows([["severity", "job_id", "title", "problem"], *problems])
-        report(["", "### Problems (full list in the CSV under Artifacts)"]
+    if problems:
+        report(["", f"### Problems (full list in {ERRORS_CSV})"]
                + [f"- {severity}: {job_id} {title}: {text}"
                   for severity, job_id, title, text in problems[:20]])
-        print(f"::warning::{len(problems)} problem(s) this run. See {path.name} in the run's Artifacts")
+        print(f"::warning::{len(problems)} problem(s) this run. See {ERRORS_CSV}")
     if failure:
         sys.exit(f"ERROR: {failure}")
 
