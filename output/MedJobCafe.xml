@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <source xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><jobs>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147529 ]]>
 </jobnumber>
@@ -36,9 +36,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147531 ]]>
 </jobnumber>
@@ -71,9 +71,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147532 ]]>
 </jobnumber>
@@ -106,9 +106,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147519 ]]>
 </jobnumber>
@@ -141,9 +141,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147527 ]]>
 </jobnumber>
@@ -176,9 +176,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147530 ]]>
 </jobnumber>
@@ -211,9 +211,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147515 ]]>
 </jobnumber>
@@ -246,9 +246,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147516 ]]>
 </jobnumber>
@@ -281,9 +281,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147517 ]]>
 </jobnumber>
@@ -316,9 +316,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147514 ]]>
 </jobnumber>
@@ -351,9 +351,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147389 ]]>
 </jobnumber>
@@ -386,9 +386,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147491 ]]>
 </jobnumber>
@@ -421,9 +421,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147512 ]]>
 </jobnumber>
@@ -456,9 +456,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145969 ]]>
 </jobnumber>
@@ -491,9 +491,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147442 ]]>
 </jobnumber>
@@ -526,9 +526,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147441 ]]>
 </jobnumber>
@@ -561,9 +561,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147440 ]]>
 </jobnumber>
@@ -596,9 +596,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147439 ]]>
 </jobnumber>
@@ -631,9 +631,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147496 ]]>
 </jobnumber>
@@ -666,9 +666,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147485 ]]>
 </jobnumber>
@@ -701,9 +701,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147462 ]]>
 </jobnumber>
@@ -736,9 +736,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147499 ]]>
 </jobnumber>
@@ -771,9 +771,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147450 ]]>
 </jobnumber>
@@ -806,9 +806,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147460 ]]>
 </jobnumber>
@@ -841,9 +841,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147459 ]]>
 </jobnumber>
@@ -876,9 +876,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147434 ]]>
 </jobnumber>
@@ -911,9 +911,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143714 ]]>
 </jobnumber>
@@ -946,9 +946,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147374 ]]>
 </jobnumber>
@@ -981,9 +981,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147372 ]]>
 </jobnumber>
@@ -1016,9 +1016,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147339 ]]>
 </jobnumber>
@@ -1051,9 +1051,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147336 ]]>
 </jobnumber>
@@ -1086,9 +1086,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147337 ]]>
 </jobnumber>
@@ -1121,9 +1121,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147375 ]]>
 </jobnumber>
@@ -1156,9 +1156,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147335 ]]>
 </jobnumber>
@@ -1191,9 +1191,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147281 ]]>
 </jobnumber>
@@ -1226,9 +1226,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147402 ]]>
 </jobnumber>
@@ -1261,9 +1261,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147347 ]]>
 </jobnumber>
@@ -1296,9 +1296,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147404 ]]>
 </jobnumber>
@@ -1331,9 +1331,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147367 ]]>
 </jobnumber>
@@ -1366,9 +1366,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147360 ]]>
 </jobnumber>
@@ -1401,9 +1401,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147373 ]]>
 </jobnumber>
@@ -1436,9 +1436,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147340 ]]>
 </jobnumber>
@@ -1471,9 +1471,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147352 ]]>
 </jobnumber>
@@ -1506,9 +1506,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147394 ]]>
 </jobnumber>
@@ -1541,9 +1541,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147076 ]]>
 </jobnumber>
@@ -1576,9 +1576,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147321 ]]>
 </jobnumber>
@@ -1611,9 +1611,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147320 ]]>
 </jobnumber>
@@ -1646,9 +1646,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147314 ]]>
 </jobnumber>
@@ -1681,9 +1681,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143715 ]]>
 </jobnumber>
@@ -1716,9 +1716,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 139523 ]]>
 </jobnumber>
@@ -1751,9 +1751,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147313 ]]>
 </jobnumber>
@@ -1786,9 +1786,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147276 ]]>
 </jobnumber>
@@ -1821,9 +1821,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142042 ]]>
 </jobnumber>
@@ -1856,9 +1856,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146940 ]]>
 </jobnumber>
@@ -1891,9 +1891,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145960 ]]>
 </jobnumber>
@@ -1926,9 +1926,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145841 ]]>
 </jobnumber>
@@ -1961,9 +1961,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145858 ]]>
 </jobnumber>
@@ -1996,9 +1996,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143562 ]]>
 </jobnumber>
@@ -2031,9 +2031,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146827 ]]>
 </jobnumber>
@@ -2066,9 +2066,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146777 ]]>
 </jobnumber>
@@ -2101,9 +2101,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146965 ]]>
 </jobnumber>
@@ -2136,9 +2136,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146531 ]]>
 </jobnumber>
@@ -2171,9 +2171,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146664 ]]>
 </jobnumber>
@@ -2206,9 +2206,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145928 ]]>
 </jobnumber>
@@ -2241,9 +2241,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145897 ]]>
 </jobnumber>
@@ -2276,9 +2276,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145862 ]]>
 </jobnumber>
@@ -2311,9 +2311,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144605 ]]>
 </jobnumber>
@@ -2346,9 +2346,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144604 ]]>
 </jobnumber>
@@ -2381,9 +2381,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144603 ]]>
 </jobnumber>
@@ -2416,9 +2416,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146780 ]]>
 </jobnumber>
@@ -2451,9 +2451,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146732 ]]>
 </jobnumber>
@@ -2486,9 +2486,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146665 ]]>
 </jobnumber>
@@ -2521,9 +2521,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146690 ]]>
 </jobnumber>
@@ -2556,9 +2556,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146652 ]]>
 </jobnumber>
@@ -2591,9 +2591,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146291 ]]>
 </jobnumber>
@@ -2626,9 +2626,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146458 ]]>
 </jobnumber>
@@ -2661,9 +2661,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146139 ]]>
 </jobnumber>
@@ -2696,9 +2696,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146733 ]]>
 </jobnumber>
@@ -2731,9 +2731,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144608 ]]>
 </jobnumber>
@@ -2766,9 +2766,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147254 ]]>
 </jobnumber>
@@ -2801,9 +2801,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147184 ]]>
 </jobnumber>
@@ -2836,9 +2836,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147139 ]]>
 </jobnumber>
@@ -2871,9 +2871,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147249 ]]>
 </jobnumber>
@@ -2906,9 +2906,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147245 ]]>
 </jobnumber>
@@ -2941,9 +2941,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146466 ]]>
 </jobnumber>
@@ -2976,9 +2976,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145791 ]]>
 </jobnumber>
@@ -3011,9 +3011,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145810 ]]>
 </jobnumber>
@@ -3046,9 +3046,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142765 ]]>
 </jobnumber>
@@ -3081,9 +3081,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146823 ]]>
 </jobnumber>
@@ -3116,9 +3116,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146817 ]]>
 </jobnumber>
@@ -3151,9 +3151,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145404 ]]>
 </jobnumber>
@@ -3186,9 +3186,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145313 ]]>
 </jobnumber>
@@ -3221,9 +3221,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 138739 ]]>
 </jobnumber>
@@ -3256,9 +3256,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147296 ]]>
 </jobnumber>
@@ -3291,9 +3291,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147305 ]]>
 </jobnumber>
@@ -3326,9 +3326,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147146 ]]>
 </jobnumber>
@@ -3361,9 +3361,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147203 ]]>
 </jobnumber>
@@ -3396,9 +3396,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146826 ]]>
 </jobnumber>
@@ -3431,9 +3431,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146668 ]]>
 </jobnumber>
@@ -3466,9 +3466,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146703 ]]>
 </jobnumber>
@@ -3501,9 +3501,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146096 ]]>
 </jobnumber>
@@ -3536,9 +3536,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144229 ]]>
 </jobnumber>
@@ -3571,9 +3571,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144226 ]]>
 </jobnumber>
@@ -3606,9 +3606,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144143 ]]>
 </jobnumber>
@@ -3641,9 +3641,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144053 ]]>
 </jobnumber>
@@ -3676,9 +3676,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142993 ]]>
 </jobnumber>
@@ -3711,9 +3711,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147061 ]]>
 </jobnumber>
@@ -3746,9 +3746,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146424 ]]>
 </jobnumber>
@@ -3781,9 +3781,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146383 ]]>
 </jobnumber>
@@ -3816,9 +3816,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146340 ]]>
 </jobnumber>
@@ -3851,9 +3851,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146301 ]]>
 </jobnumber>
@@ -3886,9 +3886,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146264 ]]>
 </jobnumber>
@@ -3921,9 +3921,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145617 ]]>
 </jobnumber>
@@ -3956,9 +3956,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145613 ]]>
 </jobnumber>
@@ -3991,9 +3991,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145541 ]]>
 </jobnumber>
@@ -4026,9 +4026,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145209 ]]>
 </jobnumber>
@@ -4061,9 +4061,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145224 ]]>
 </jobnumber>
@@ -4096,9 +4096,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144299 ]]>
 </jobnumber>
@@ -4131,9 +4131,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 139536 ]]>
 </jobnumber>
@@ -4166,9 +4166,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 138269 ]]>
 </jobnumber>
@@ -4201,9 +4201,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132365 ]]>
 </jobnumber>
@@ -4236,9 +4236,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142850 ]]>
 </jobnumber>
@@ -4271,9 +4271,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147080 ]]>
 </jobnumber>
@@ -4306,9 +4306,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146831 ]]>
 </jobnumber>
@@ -4341,9 +4341,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146240 ]]>
 </jobnumber>
@@ -4376,9 +4376,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146149 ]]>
 </jobnumber>
@@ -4411,9 +4411,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146145 ]]>
 </jobnumber>
@@ -4446,9 +4446,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145769 ]]>
 </jobnumber>
@@ -4481,9 +4481,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 141627 ]]>
 </jobnumber>
@@ -4516,9 +4516,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145806 ]]>
 </jobnumber>
@@ -4551,9 +4551,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145805 ]]>
 </jobnumber>
@@ -4586,9 +4586,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143224 ]]>
 </jobnumber>
@@ -4621,9 +4621,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 135863 ]]>
 </jobnumber>
@@ -4656,9 +4656,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 135871 ]]>
 </jobnumber>
@@ -4691,9 +4691,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 135868 ]]>
 </jobnumber>
@@ -4726,9 +4726,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145066 ]]>
 </jobnumber>
@@ -4761,9 +4761,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145511 ]]>
 </jobnumber>
@@ -4796,9 +4796,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145539 ]]>
 </jobnumber>
@@ -4831,9 +4831,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145481 ]]>
 </jobnumber>
@@ -4866,9 +4866,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142554 ]]>
 </jobnumber>
@@ -4901,9 +4901,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142778 ]]>
 </jobnumber>
@@ -4936,9 +4936,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 130185 ]]>
 </jobnumber>
@@ -4971,9 +4971,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146356 ]]>
 </jobnumber>
@@ -5006,9 +5006,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143816 ]]>
 </jobnumber>
@@ -5041,9 +5041,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143814 ]]>
 </jobnumber>
@@ -5076,9 +5076,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143716 ]]>
 </jobnumber>
@@ -5111,9 +5111,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146154 ]]>
 </jobnumber>
@@ -5146,9 +5146,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146153 ]]>
 </jobnumber>
@@ -5181,9 +5181,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146373 ]]>
 </jobnumber>
@@ -5216,9 +5216,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ CRNA ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146141 ]]>
 </jobnumber>
@@ -5251,9 +5251,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147262 ]]>
 </jobnumber>
@@ -5286,9 +5286,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147196 ]]>
 </jobnumber>
@@ -5321,9 +5321,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Pharmacy ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147175 ]]>
 </jobnumber>
@@ -5356,9 +5356,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147189 ]]>
 </jobnumber>
@@ -5391,9 +5391,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143632 ]]>
 </jobnumber>
@@ -5426,9 +5426,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126339 ]]>
 </jobnumber>
@@ -5461,9 +5461,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126207 ]]>
 </jobnumber>
@@ -5496,9 +5496,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126168 ]]>
 </jobnumber>
@@ -5531,9 +5531,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142017 ]]>
 </jobnumber>
@@ -5566,9 +5566,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143805 ]]>
 </jobnumber>
@@ -5601,9 +5601,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146093 ]]>
 </jobnumber>
@@ -5636,9 +5636,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144198 ]]>
 </jobnumber>
@@ -5671,9 +5671,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 141615 ]]>
 </jobnumber>
@@ -5706,9 +5706,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 140124 ]]>
 </jobnumber>
@@ -5741,9 +5741,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 139939 ]]>
 </jobnumber>
@@ -5776,9 +5776,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 123591 ]]>
 </jobnumber>
@@ -5811,9 +5811,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 123585 ]]>
 </jobnumber>
@@ -5846,9 +5846,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 119727 ]]>
 </jobnumber>
@@ -5881,9 +5881,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126217 ]]>
 </jobnumber>
@@ -5916,9 +5916,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126213 ]]>
 </jobnumber>
@@ -5951,9 +5951,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126167 ]]>
 </jobnumber>
@@ -5986,9 +5986,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 124829 ]]>
 </jobnumber>
@@ -6021,9 +6021,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 124060 ]]>
 </jobnumber>
@@ -6056,9 +6056,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146915 ]]>
 </jobnumber>
@@ -6091,9 +6091,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146189 ]]>
 </jobnumber>
@@ -6126,9 +6126,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146094 ]]>
 </jobnumber>
@@ -6161,9 +6161,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144435 ]]>
 </jobnumber>
@@ -6196,9 +6196,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 140566 ]]>
 </jobnumber>
@@ -6231,9 +6231,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 139660 ]]>
 </jobnumber>
@@ -6266,9 +6266,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 139758 ]]>
 </jobnumber>
@@ -6301,9 +6301,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126198 ]]>
 </jobnumber>
@@ -6336,9 +6336,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126163 ]]>
 </jobnumber>
@@ -6371,9 +6371,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 124578 ]]>
 </jobnumber>
@@ -6406,9 +6406,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 124422 ]]>
 </jobnumber>
@@ -6441,9 +6441,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144326 ]]>
 </jobnumber>
@@ -6476,9 +6476,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 141497 ]]>
 </jobnumber>
@@ -6511,9 +6511,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 141519 ]]>
 </jobnumber>
@@ -6546,9 +6546,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 139946 ]]>
 </jobnumber>
@@ -6581,9 +6581,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 124043 ]]>
 </jobnumber>
@@ -6616,9 +6616,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 123634 ]]>
 </jobnumber>
@@ -6651,9 +6651,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 123593 ]]>
 </jobnumber>
@@ -6686,9 +6686,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126157 ]]>
 </jobnumber>
@@ -6721,9 +6721,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 124418 ]]>
 </jobnumber>
@@ -6756,9 +6756,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146852 ]]>
 </jobnumber>
@@ -6791,9 +6791,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146207 ]]>
 </jobnumber>
@@ -6826,9 +6826,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144460 ]]>
 </jobnumber>
@@ -6861,9 +6861,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144260 ]]>
 </jobnumber>
@@ -6896,9 +6896,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144340 ]]>
 </jobnumber>
@@ -6931,9 +6931,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 141427 ]]>
 </jobnumber>
@@ -6966,9 +6966,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 124044 ]]>
 </jobnumber>
@@ -7001,9 +7001,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 123619 ]]>
 </jobnumber>
@@ -7036,9 +7036,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 128875 ]]>
 </jobnumber>
@@ -7071,9 +7071,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126206 ]]>
 </jobnumber>
@@ -7106,9 +7106,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126200 ]]>
 </jobnumber>
@@ -7141,9 +7141,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126193 ]]>
 </jobnumber>
@@ -7176,9 +7176,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126162 ]]>
 </jobnumber>
@@ -7211,9 +7211,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126158 ]]>
 </jobnumber>
@@ -7246,9 +7246,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126174 ]]>
 </jobnumber>
@@ -7281,9 +7281,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 126171 ]]>
 </jobnumber>
@@ -7316,9 +7316,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 124823 ]]>
 </jobnumber>
@@ -7351,9 +7351,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146757 ]]>
 </jobnumber>
@@ -7386,9 +7386,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144262 ]]>
 </jobnumber>
@@ -7421,9 +7421,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 141573 ]]>
 </jobnumber>
@@ -7456,9 +7456,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 141407 ]]>
 </jobnumber>
@@ -7491,9 +7491,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 141402 ]]>
 </jobnumber>
@@ -7526,9 +7526,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 123607 ]]>
 </jobnumber>
@@ -7561,9 +7561,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 119947 ]]>
 </jobnumber>
@@ -7596,9 +7596,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144044 ]]>
 </jobnumber>
@@ -7631,9 +7631,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143143 ]]>
 </jobnumber>
@@ -7666,9 +7666,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143144 ]]>
 </jobnumber>
@@ -7701,9 +7701,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 141731 ]]>
 </jobnumber>
@@ -7736,9 +7736,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142820 ]]>
 </jobnumber>
@@ -7771,9 +7771,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146549 ]]>
 </jobnumber>
@@ -7806,9 +7806,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146317 ]]>
 </jobnumber>
@@ -7841,9 +7841,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 136269 ]]>
 </jobnumber>
@@ -7876,9 +7876,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 136263 ]]>
 </jobnumber>
@@ -7911,9 +7911,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132485 ]]>
 </jobnumber>
@@ -7946,9 +7946,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144469 ]]>
 </jobnumber>
@@ -7981,9 +7981,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143409 ]]>
 </jobnumber>
@@ -8016,9 +8016,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144750 ]]>
 </jobnumber>
@@ -8051,9 +8051,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 137865 ]]>
 </jobnumber>
@@ -8086,9 +8086,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 137578 ]]>
 </jobnumber>
@@ -8121,9 +8121,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145280 ]]>
 </jobnumber>
@@ -8156,9 +8156,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 136273 ]]>
 </jobnumber>
@@ -8191,9 +8191,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 136260 ]]>
 </jobnumber>
@@ -8226,9 +8226,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 136257 ]]>
 </jobnumber>
@@ -8261,9 +8261,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 135998 ]]>
 </jobnumber>
@@ -8296,9 +8296,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132583 ]]>
 </jobnumber>
@@ -8331,9 +8331,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132491 ]]>
 </jobnumber>
@@ -8366,9 +8366,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132577 ]]>
 </jobnumber>
@@ -8401,9 +8401,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132576 ]]>
 </jobnumber>
@@ -8436,9 +8436,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132499 ]]>
 </jobnumber>
@@ -8471,9 +8471,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142434 ]]>
 </jobnumber>
@@ -8506,9 +8506,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142600 ]]>
 </jobnumber>
@@ -8541,9 +8541,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144259 ]]>
 </jobnumber>
@@ -8576,9 +8576,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144202 ]]>
 </jobnumber>
@@ -8611,9 +8611,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142269 ]]>
 </jobnumber>
@@ -8646,9 +8646,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142716 ]]>
 </jobnumber>
@@ -8681,9 +8681,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145952 ]]>
 </jobnumber>
@@ -8716,9 +8716,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144799 ]]>
 </jobnumber>
@@ -8751,9 +8751,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144569 ]]>
 </jobnumber>
@@ -8786,9 +8786,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144451 ]]>
 </jobnumber>
@@ -8821,9 +8821,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 136258 ]]>
 </jobnumber>
@@ -8856,9 +8856,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 135994 ]]>
 </jobnumber>
@@ -8891,9 +8891,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132582 ]]>
 </jobnumber>
@@ -8926,9 +8926,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132483 ]]>
 </jobnumber>
@@ -8961,9 +8961,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132482 ]]>
 </jobnumber>
@@ -8996,9 +8996,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132468 ]]>
 </jobnumber>
@@ -9031,9 +9031,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142615 ]]>
 </jobnumber>
@@ -9066,9 +9066,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144494 ]]>
 </jobnumber>
@@ -9101,9 +9101,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144169 ]]>
 </jobnumber>
@@ -9136,9 +9136,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143285 ]]>
 </jobnumber>
@@ -9171,9 +9171,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 141609 ]]>
 </jobnumber>
@@ -9206,9 +9206,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142139 ]]>
 </jobnumber>
@@ -9241,9 +9241,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146491 ]]>
 </jobnumber>
@@ -9276,9 +9276,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146456 ]]>
 </jobnumber>
@@ -9311,9 +9311,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145903 ]]>
 </jobnumber>
@@ -9346,9 +9346,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144545 ]]>
 </jobnumber>
@@ -9381,9 +9381,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 135992 ]]>
 </jobnumber>
@@ -9416,9 +9416,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132435 ]]>
 </jobnumber>
@@ -9451,9 +9451,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142732 ]]>
 </jobnumber>
@@ -9486,9 +9486,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144468 ]]>
 </jobnumber>
@@ -9521,9 +9521,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144461 ]]>
 </jobnumber>
@@ -9556,9 +9556,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142903 ]]>
 </jobnumber>
@@ -9591,9 +9591,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142943 ]]>
 </jobnumber>
@@ -9626,9 +9626,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142857 ]]>
 </jobnumber>
@@ -9661,9 +9661,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142941 ]]>
 </jobnumber>
@@ -9696,9 +9696,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142717 ]]>
 </jobnumber>
@@ -9731,9 +9731,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145876 ]]>
 </jobnumber>
@@ -9766,9 +9766,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144846 ]]>
 </jobnumber>
@@ -9801,9 +9801,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144710 ]]>
 </jobnumber>
@@ -9836,9 +9836,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 137541 ]]>
 </jobnumber>
@@ -9871,9 +9871,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 137369 ]]>
 </jobnumber>
@@ -9906,9 +9906,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 136945 ]]>
 </jobnumber>
@@ -9941,9 +9941,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 135990 ]]>
 </jobnumber>
@@ -9976,9 +9976,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 132479 ]]>
 </jobnumber>
@@ -10011,9 +10011,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142470 ]]>
 </jobnumber>
@@ -10046,9 +10046,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Radiology and Cardiology ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 142602 ]]>
 </jobnumber>
@@ -10081,9 +10081,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 135427 ]]>
 </jobnumber>
@@ -10116,9 +10116,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 134460 ]]>
 </jobnumber>
@@ -10151,9 +10151,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145253 ]]>
 </jobnumber>
@@ -10186,9 +10186,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145348 ]]>
 </jobnumber>
@@ -10221,9 +10221,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Behavioral Health and Social Services ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145324 ]]>
 </jobnumber>
@@ -10256,9 +10256,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145358 ]]>
 </jobnumber>
@@ -10291,9 +10291,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133783 ]]>
 </jobnumber>
@@ -10326,9 +10326,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133757 ]]>
 </jobnumber>
@@ -10361,9 +10361,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133703 ]]>
 </jobnumber>
@@ -10396,9 +10396,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133571 ]]>
 </jobnumber>
@@ -10431,9 +10431,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133570 ]]>
 </jobnumber>
@@ -10466,9 +10466,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146828 ]]>
 </jobnumber>
@@ -10501,9 +10501,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146318 ]]>
 </jobnumber>
@@ -10536,9 +10536,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145293 ]]>
 </jobnumber>
@@ -10571,9 +10571,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145976 ]]>
 </jobnumber>
@@ -10606,9 +10606,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144564 ]]>
 </jobnumber>
@@ -10641,9 +10641,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 134230 ]]>
 </jobnumber>
@@ -10676,9 +10676,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 134229 ]]>
 </jobnumber>
@@ -10711,9 +10711,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dietary and Nutritional Services Providers ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145973 ]]>
 </jobnumber>
@@ -10746,9 +10746,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145282 ]]>
 </jobnumber>
@@ -10781,9 +10781,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133704 ]]>
 </jobnumber>
@@ -10816,9 +10816,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133595 ]]>
 </jobnumber>
@@ -10851,9 +10851,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133568 ]]>
 </jobnumber>
@@ -10886,9 +10886,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133403 ]]>
 </jobnumber>
@@ -10921,9 +10921,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146737 ]]>
 </jobnumber>
@@ -10956,9 +10956,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145291 ]]>
 </jobnumber>
@@ -10991,9 +10991,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144450 ]]>
 </jobnumber>
@@ -11026,9 +11026,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144438 ]]>
 </jobnumber>
@@ -11061,9 +11061,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 138255 ]]>
 </jobnumber>
@@ -11096,9 +11096,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 138251 ]]>
 </jobnumber>
@@ -11131,9 +11131,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 134936 ]]>
 </jobnumber>
@@ -11166,9 +11166,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146030 ]]>
 </jobnumber>
@@ -11201,9 +11201,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145267 ]]>
 </jobnumber>
@@ -11236,9 +11236,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145265 ]]>
 </jobnumber>
@@ -11271,9 +11271,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145283 ]]>
 </jobnumber>
@@ -11306,9 +11306,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133815 ]]>
 </jobnumber>
@@ -11341,9 +11341,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133782 ]]>
 </jobnumber>
@@ -11376,9 +11376,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133749 ]]>
 </jobnumber>
@@ -11411,9 +11411,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133573 ]]>
 </jobnumber>
@@ -11446,9 +11446,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133572 ]]>
 </jobnumber>
@@ -11481,9 +11481,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133569 ]]>
 </jobnumber>
@@ -11516,9 +11516,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Respiratory and Neuro Diagnostics Providers ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133567 ]]>
 </jobnumber>
@@ -11551,9 +11551,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146746 ]]>
 </jobnumber>
@@ -11586,9 +11586,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146583 ]]>
 </jobnumber>
@@ -11621,9 +11621,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145360 ]]>
 </jobnumber>
@@ -11656,9 +11656,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144462 ]]>
 </jobnumber>
@@ -11691,9 +11691,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 138253 ]]>
 </jobnumber>
@@ -11726,9 +11726,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 138252 ]]>
 </jobnumber>
@@ -11761,9 +11761,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 135685 ]]>
 </jobnumber>
@@ -11796,9 +11796,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 134228 ]]>
 </jobnumber>
@@ -11831,9 +11831,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Behavioral Health and Social Services ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146922 ]]>
 </jobnumber>
@@ -11866,9 +11866,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145951 ]]>
 </jobnumber>
@@ -11901,9 +11901,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145251 ]]>
 </jobnumber>
@@ -11936,9 +11936,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145288 ]]>
 </jobnumber>
@@ -11971,9 +11971,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133813 ]]>
 </jobnumber>
@@ -12006,9 +12006,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133784 ]]>
 </jobnumber>
@@ -12041,9 +12041,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146736 ]]>
 </jobnumber>
@@ -12076,9 +12076,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145499 ]]>
 </jobnumber>
@@ -12111,9 +12111,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146018 ]]>
 </jobnumber>
@@ -12146,9 +12146,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147125 ]]>
 </jobnumber>
@@ -12181,9 +12181,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133814 ]]>
 </jobnumber>
@@ -12216,9 +12216,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 133453 ]]>
 </jobnumber>
@@ -12251,9 +12251,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146928 ]]>
 </jobnumber>
@@ -12286,9 +12286,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146476 ]]>
 </jobnumber>
@@ -12321,9 +12321,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146341 ]]>
 </jobnumber>
@@ -12356,9 +12356,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144445 ]]>
 </jobnumber>
@@ -12391,9 +12391,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146967 ]]>
 </jobnumber>
@@ -12426,9 +12426,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146475 ]]>
 </jobnumber>
@@ -12461,9 +12461,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146319 ]]>
 </jobnumber>
@@ -12496,9 +12496,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145687 ]]>
 </jobnumber>
@@ -12531,9 +12531,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145554 ]]>
 </jobnumber>
@@ -12566,9 +12566,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143631 ]]>
 </jobnumber>
@@ -12601,9 +12601,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143258 ]]>
 </jobnumber>
@@ -12636,9 +12636,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143244 ]]>
 </jobnumber>
@@ -12671,9 +12671,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145165 ]]>
 </jobnumber>
@@ -12706,9 +12706,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144985 ]]>
 </jobnumber>
@@ -12741,9 +12741,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144749 ]]>
 </jobnumber>
@@ -12776,9 +12776,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146914 ]]>
 </jobnumber>
@@ -12811,9 +12811,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146917 ]]>
 </jobnumber>
@@ -12846,9 +12846,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146412 ]]>
 </jobnumber>
@@ -12881,9 +12881,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145784 ]]>
 </jobnumber>
@@ -12916,9 +12916,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145223 ]]>
 </jobnumber>
@@ -12951,9 +12951,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143266 ]]>
 </jobnumber>
@@ -12986,9 +12986,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145823 ]]>
 </jobnumber>
@@ -13021,9 +13021,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144915 ]]>
 </jobnumber>
@@ -13056,9 +13056,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 138379 ]]>
 </jobnumber>
@@ -13091,9 +13091,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146380 ]]>
 </jobnumber>
@@ -13126,9 +13126,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146414 ]]>
 </jobnumber>
@@ -13161,9 +13161,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 139689 ]]>
 </jobnumber>
@@ -13196,9 +13196,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 139686 ]]>
 </jobnumber>
@@ -13231,9 +13231,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 139227 ]]>
 </jobnumber>
@@ -13266,9 +13266,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 139088 ]]>
 </jobnumber>
@@ -13301,9 +13301,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146346 ]]>
 </jobnumber>
@@ -13336,9 +13336,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Behavioral Health and Social Services ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146410 ]]>
 </jobnumber>
@@ -13371,9 +13371,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145686 ]]>
 </jobnumber>
@@ -13406,9 +13406,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145548 ]]>
 </jobnumber>
@@ -13441,9 +13441,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145255 ]]>
 </jobnumber>
@@ -13476,9 +13476,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143299 ]]>
 </jobnumber>
@@ -13511,9 +13511,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144777 ]]>
 </jobnumber>
@@ -13546,9 +13546,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 138313 ]]>
 </jobnumber>
@@ -13581,9 +13581,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 147040 ]]>
 </jobnumber>
@@ -13616,9 +13616,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Behavioral Health and Social Services ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146920 ]]>
 </jobnumber>
@@ -13651,9 +13651,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146900 ]]>
 </jobnumber>
@@ -13686,9 +13686,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146899 ]]>
 </jobnumber>
@@ -13721,9 +13721,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146266 ]]>
 </jobnumber>
@@ -13756,9 +13756,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nursing Administrator ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 146411 ]]>
 </jobnumber>
@@ -13791,9 +13791,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145780 ]]>
 </jobnumber>
@@ -13826,9 +13826,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ RN ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145768 ]]>
 </jobnumber>
@@ -13861,9 +13861,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Therapy/Rehabilitation ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145600 ]]>
 </jobnumber>
@@ -13896,9 +13896,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Non-Clinical ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145598 ]]>
 </jobnumber>
@@ -13931,9 +13931,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145555 ]]>
 </jobnumber>
@@ -13966,9 +13966,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 145266 ]]>
 </jobnumber>
@@ -14001,9 +14001,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 143395 ]]>
 </jobnumber>
@@ -14036,9 +14036,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Nurse Practitioner ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 144726 ]]>
 </jobnumber>
@@ -14071,9 +14071,9 @@
 </jobdescription>
 </job>
 <job>
-<jobtype>
+<occupation>
 <![CDATA[ Dentistry ]]>
-</jobtype>
+</occupation>
 <jobnumber>
 <![CDATA[ 139358 ]]>
 </jobnumber>
