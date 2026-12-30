@@ -107,6 +107,19 @@ JOB_TYPES = [
      "Non-Clinical"),
 ]
 
+# Rehab and therapy directors go out as this occupation, by category or title.
+REHAB_DIRECTOR = re.compile(r"director of (rehab|therapy)|\b(rehab\w*|therapy) director", re.I)
+REHAB_DIRECTOR_OCCUPATION = "Nursing Administrator"
+
+# Therapy jobs that are left out, by category or title: COTAs, speech-language
+# pathologists, physical therapists and physical therapist assistants.
+# Occupational therapists are kept. Delete a line to bring that group back.
+REMOVED_THERAPY = [
+    r"\bcotas?\b|occupational therap(y|ist) assistant",
+    r"speech.{0,10}patholog|speech therap|\bslps?\b",
+    r"physical therap(y|ist)|\bptas?\b",   # includes physical therapist assistants
+]
+
 # Physician assistants are left out, including those filed under Advanced Practice
 # Providers. Jobs open to either an NP or a PA are kept as NP.
 PHYSICIAN_ASSISTANT = re.compile(r"physician ass(istant|ociate)|\bpa-c\b|^pa\b(?!,)", re.I)
@@ -159,8 +172,9 @@ NURSING_SPECIALTIES = {
         (r"hematology", "Hematology/Oncology"),
     ],
     "Nursing Administrator": [
-        (r"chief nursing", "Chief Nursing Officer (CNO)"),
+        (r"chief nursing", "Director of Nursing"),
         (r"director of nursing", "Director of Nursing"),
+        (r"director of (rehab|therapy)|(rehab\w*|therapy) director", "Department Director"),
         (r"supervisor", "Supervisor"),
         (r"nurse manager", "Nurse Manager"),
     ],
@@ -173,6 +187,226 @@ NURSING_SPECIALTIES = {
         (r"home (health|care)", "Home Health"),
     ],
 }
+
+# The occupations NursingJobCafe and Dentist Job Cafe allow, with their specialties.
+# Jobs in any other occupation are left out (pharmacy, therapy, behavioral health,
+# respiratory, dietary, non-clinical, radiology and so on).
+# A specialty that isn't allowed is sent as the first of FALLBACK_SPECIALTIES that is.
+FALLBACK_SPECIALTIES = ["Other", "Clinical Care Specialist/Staff Nurse", "General Dentistry",
+                        "Customer Service/Receptionist"]
+ALLOWED_SPECIALTIES = {
+    "Certified Nursing Assistant/Healthcare Technician/Patient Care Technician": [
+        "Academic/Faculty/Research",
+        "Clinical Care Specialist/Staff Nurse",
+        "Correctional Medicine",
+        "Critical Care/ICU/PICU/NICU",
+        "Emergency and Trauma",
+        "Family Practice/Primary Care",
+        "Geriatrics",
+        "Hospice/Palliative Medicine",
+        "Medsurg",
+        "Oncology",
+        "Operating Room",
+        "Other",
+        "Pediatrics",
+        "Psychiatric-Mental Health",
+        "Womens Health",
+    ],
+    "Clinical Nurse Specialist": [
+        "Academic/Faculty/Research",
+        "Addiction Medicine",
+        "Clinical Care Specialist/Staff Nurse",
+        "Clinical Manager/Admin",
+        "Family Practice/Primary Care",
+    ],
+    "CRNA": [
+        "Anesthesiology",
+        "Anesthesiology-Cardiac",
+        "Anesthesiology-Obstetric",
+        "Anesthesiology-Pain Management",
+        "Anesthesiology-Pediatrics",
+        "Other",
+    ],
+    "LPN/LVN": [
+        "Ambulatory Care",
+        "Clinical Care Specialist/Staff Nurse",
+        "Clinical Manager/Admin",
+        "Family Practice/Primary Care",
+        "Geriatrics",
+        "Home Health",
+        "Hospice/Palliative Medicine",
+        "Oncology",
+        "Operating Room",
+        "Pediatrics",
+        "Urgent Care",
+    ],
+    "Midwife": [
+        "Obstetrics",
+        "Other",
+    ],
+    "Nurse Practitioner": [
+        "Academic/Faculty/Research",
+        "Addiction Medicine",
+        "Allergy/Immunology",
+        "Anesthesiology",
+        "Bariatric Medicine",
+        "Cardiology",
+        "Correctional Medicine",
+        "Critical Care/ICU/PICU/NICU",
+        "Dermatology",
+        "Emergency Medicine",
+        "Endocrinology",
+        "Family Practice/Primary Care",
+        "Gastroenterology",
+        "Geriatrics",
+        "Hematology/Oncology",
+        "Home Health",
+        "Hospice/Palliative Medicine",
+        "Hospitalist",
+        "Infectious Disease",
+        "Internal Medicine",
+        "Labor and Delivery",
+        "Neonatology",
+        "Nephrology",
+        "Neurology",
+        "Obstetrics",
+        "Occupational Medicine",
+        "Oncology",
+        "Orthopedics",
+        "Other",
+        "Otolaryngology",
+        "Pain Management",
+        "Pediatrics",
+        "Physiatry/Physical Medicine & Rehabilitation",
+        "Podiatric Medicine",
+        "Psychiatric-Mental Health",
+        "Pulmonology",
+        "Rheumatology",
+        "Sleep Medicine",
+        "Surgery-General",
+        "Surgery-Neurosurgery",
+        "Surgery-Vascular",
+        "Urgent Care",
+        "Urology",
+        "Womens Health",
+        "Wound, Burn and Ostomy",
+    ],
+    "Nursing Administrator": [
+        "Clinical Nurse Manager",
+        "Department Director",
+        "Director of Nursing",
+        "Nurse Manager",
+        "Other",
+        "Supervisor",
+    ],
+    "RN": [
+        "Academic/Faculty/Research",
+        "Acute Care",
+        "Addiction Medicine",
+        "Anesthesiology",
+        "Anesthesiology-Cardiac",
+        "Cardiac Care",
+        "Case Management",
+        "Cath Lab",
+        "Clinical Care Specialist/Staff Nurse",
+        "Clinical Manager/Admin",
+        "Critical Care/ICU/PICU/NICU",
+        "Dialysis",
+        "Emergency and Trauma",
+        "Family Practice/Primary Care",
+        "Gastroenterology",
+        "Geriatrics",
+        "Hematology/Oncology",
+        "Home Health",
+        "Hospice/Palliative Medicine",
+        "Infectious Disease",
+        "Infusion",
+        "Internal Medicine",
+        "Labor and Delivery",
+        "Medsurg",
+        "Nephrology",
+        "Nursery",
+        "Occupational Medicine",
+        "Oncology",
+        "Operating Room",
+        "Orthopedics/Neurology",
+        "Other",
+        "Pain Management",
+        "Pediatrics",
+        "Psychiatric-Mental Health",
+        "Public/Community Health",
+        "Pulmonology",
+        "Radiology",
+        "Recovery Room/PACU",
+        "Rehabilitation/Stepdown",
+        "Telehealth",
+        "Telemetry",
+        "Urgent Care",
+        "Womens Health",
+        "Wound, Burn and Ostomy",
+    ],
+    # Dentist Job Cafe
+    "Dental Assistant": [
+        "Dental/Biomaterials",
+        "Endodontics",
+        "Expanded Function",
+        "General Dentistry",
+        "Pediatrics",
+    ],
+    "Dental Hygienist": [
+        "Dental/Biomaterials",
+        "Expanded Function",
+        "General Dentistry",
+        "Other",
+        "Pediatrics",
+    ],
+    "Dental Office Administrator": [
+        "Dental/Biomaterials",
+        "General Dentistry",
+        "Orthodontics/Dentofacial Orthopedics",
+        "Pediatrics",
+    ],
+    "Dentist": [
+        "Administrative-Medical Director/CEO",
+        "Correctional Medicine",
+        "Dental/Biomaterials",
+        "Endodontics",
+        "General Dentistry",
+        "Oral and Maxillofacial",
+        "Orthodontics/Dentofacial Orthopedics",
+        "Other",
+        "Pediatrics",
+        "Periodontics",
+        "Prosthodontics",
+        "Public/Community Health",
+    ],
+    "Receptionist/Customer Service": [
+        "Customer Service/Receptionist",
+    ],
+}
+
+# Dental jobs. Title first, then category; first match wins, otherwise "Dentist".
+DENTAL_OCCUPATIONS = [
+    (r"hygien", "Dental Hygienist"),
+    (r"\befda\b|expanded function|dental assist", "Dental Assistant"),
+    (r"receptionist|front desk|customer service", "Receptionist/Customer Service"),
+    (r"office (manager|admin)|practice manager", "Dental Office Administrator"),
+    (r"dentist|odontist|dental director|surgeon", "Dentist"),
+]
+# Checked against title, category and JBoard specialty; otherwise "General Dentistry".
+DENTAL_SPECIALTIES = [
+    (r"correction", "Correctional Medicine"),
+    (r"orthodont", "Orthodontics/Dentofacial Orthopedics"),
+    (r"endodont", "Endodontics"),
+    (r"periodont", "Periodontics"),
+    (r"prosthodont", "Prosthodontics"),
+    (r"maxillofacial|\boral\b.*\bsurg", "Oral and Maxillofacial"),
+    (r"pediatric", "Pediatrics"),
+    (r"\befda\b|expanded function", "Expanded Function"),
+    (r"dental director", "Administrative-Medical Director/CEO"),
+    (r"public health|community health", "Public/Community Health"),
+    (r"receptionist|front desk|customer service", "Customer Service/Receptionist"),
+]
 
 # Every other job uses its category as the specialty (as the macro did), after these swaps.
 SPECIALTY_SWAPS = [
@@ -384,8 +618,25 @@ def is_physician_assistant(fields):
         bool(PHYSICIAN_ASSISTANT.search(category)) and job_type(category) != "Nurse Practitioner")
 
 
+def is_removed_therapy(fields):
+    category, _specialty, role = details(fields)
+    text = f"{category} | {role}"
+    return not REHAB_DIRECTOR.search(text) and \
+        any(re.search(pattern, text, re.I) for pattern in REMOVED_THERAPY)
+
+
 def get_occupation(fields):
     """Occupation to send, or None to leave the job out."""
+    found = match_job_type(fields)
+    if found == "Dentistry":
+        category, _specialty, role = details(fields)
+        return next((name for text in (role, category) for pattern, name in DENTAL_OCCUPATIONS
+                     if re.search(pattern, text, re.I)), "Dentist")
+    return found if found in ALLOWED_SPECIALTIES else None
+
+
+def match_job_type(fields):
+    """The job type before the allowed list is applied."""
     category, specialty, role = details(fields)
     exact = {k.lower(): v for k, v in OCCUPATIONS.items()}.get(" ".join(category.split()).lower())
     if exact in ("CRNA", "Midwife"):
@@ -407,6 +658,10 @@ def get_occupation(fields):
         return None
     if exact:
         return exact
+    if REHAB_DIRECTOR.search(f"{category} | {role}"):
+        return REHAB_DIRECTOR_OCCUPATION
+    if is_removed_therapy(fields):
+        return None
 
     # A category that names a nursing role, or dentistry, is trusted over the rest.
     found = job_type(category)
@@ -421,6 +676,11 @@ def get_occupation(fields):
 
 def get_specialty(fields, occupation):
     category, specialty, role = details(fields)
+    if occupation in {name for _pattern, name in DENTAL_OCCUPATIONS}:
+        return next((name for pattern, name in DENTAL_SPECIALTIES
+                     if name in ALLOWED_SPECIALTIES[occupation]
+                     and re.search(pattern, f"{role} | {category} | {specialty}", re.I)),
+                    "General Dentistry")
     rules = NURSING_SPECIALTIES.get(occupation)
     if rules is None:
         return swap(category or specialty, SPECIALTY_SWAPS)
@@ -476,6 +736,12 @@ def transform(fields, notes):
     for look_in, text, field, value in CONTAINS_RULES:
         if text.lower() in job[look_in].lower():
             job[field] = value
+
+    allowed = ALLOWED_SPECIALTIES.get(job["occupation"])
+    if allowed and job["specialty"] not in allowed:
+        fallback = next(name for name in FALLBACK_SPECIALTIES if name in allowed)
+        notes[f"{job['occupation']}: specialty '{job['specialty']}' is not allowed, sent as {fallback}"] += 1
+        job["specialty"] = fallback
     return job
 
 
@@ -574,10 +840,13 @@ def run(problem):
     lines += counts(Counter(pick(f, "specialty") for f in dropped if is_physician(f)))
     lines += ["", f"Physician assistant jobs left out: "
               f"{sum(is_physician_assistant(f) for f in dropped)}"]
-    lines += ["", "### Other jobs left out: no matching job type (category / specialty)"]
+    removed = [f for f in dropped if is_removed_therapy(f)]
+    lines += ["", "### Therapy jobs left out, by category"]
+    lines += counts(Counter(pick(f, "category") for f in removed))
+    lines += ["", "### Other jobs left out: not an allowed occupation (category / specialty)"]
     lines += counts(Counter(f"{pick(f, 'category')} / {pick(f, 'specialty')}"
                             for f in dropped
-                            if not is_physician(f) and not is_physician_assistant(f)))
+                            if f not in removed and not is_physician(f) and not is_physician_assistant(f)))
     lines += ["", "### Occupations sent"] + counts(Counter(j["occupation"] for j in jobs))
     lines += ["", "### Specialties sent"] + counts(Counter(j["specialty"] for j in jobs))
     lines += ["", "### Contact emails sent"] + counts(Counter(j["emailaddress"] for j in jobs))
